@@ -27,11 +27,11 @@ __pycache__/
 .DS_Store
 
 # IDE files
-.vscode/
 *.idea/
 
 # Environment variables file
-.env
 
 # Python virtual environment
 venv/
+config.bat
+node_modules
